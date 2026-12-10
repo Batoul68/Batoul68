@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Batoul!
 
-<!--
-**Batoul68/Batoul68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer and computer science graduate. I build full-stack web apps with React, Typescript, Java, Spring Boot, and PostgreSQL.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Game Journal](https://github.com/Batoul68/Game-Journal)** · [Live demo](game-journal-production-ea1b0f0b.up.railway.app)
+An app for keeping track of what you’re playing. You can rate games, write about them as you play, upload screenshots from your games, and keep track of a game's DLCs. I also added IGDB search so you can auto-fill game details instead of typing them all out.
+
+**[A-Lift Crane Rental](https://github.com/Batoul68/ALift_Crane)** · [See the live site](https://aliftcranerental.com/)
+A one-page site I built for a local crane rental business. It has a gallery of their work and a form for customers to request a consultation. 
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/batoul-also-dev)
